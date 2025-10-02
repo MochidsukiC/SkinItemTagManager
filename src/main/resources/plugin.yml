@@ -1,0 +1,18 @@
+name: SkinItemTagManager
+version: '1.0-SNAPSHOT'
+main: jp.houlab.mochidsuki.skinItemTagManager.SkinItemTagManagerMain
+api-version: '1.20'
+
+commands:
+  skin:
+    description: スキン管理コマンド
+    usage: /skin [サブコマンド]
+    permission: skinitemtagmanager.use
+
+permissions:
+  skinitemtagmanager.use:
+    description: スキンロッカーを開く権限
+    default: true
+  skinitemtagmanager.admin:
+    description: スキン管理の管理者権限
+    default: op
